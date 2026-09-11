@@ -1,0 +1,66 @@
+{
+  "schema": "ledger/v1",
+  "_comment": "Store membership, the single source of truth. Placeholders only. See docs/schema.md section 3. Lives at <atlas>/ledger.json, version-controlled and curated by hand.",
+  "generated": "2026-01-01T00:00:00Z",
+  "stores": [
+    {
+      "id": "atlas",
+      "kind": "atlas",
+      "path": "<vault>/atlas",
+      "owner": "personal",
+      "entry": "hot.md",
+      "status": "active",
+      "repo_key": null
+    },
+    {
+      "id": "bundle-example",
+      "kind": "bundle",
+      "path": "<vault>/example-bundle",
+      "owner": "personal",
+      "entry": "hot.md",
+      "status": "active",
+      "repo_key": null,
+      "exclude": ["_raw/**", "_sources/**", ".obsidian/**"]
+    },
+    {
+      "id": "bundle-example-dormant",
+      "kind": "bundle",
+      "path": "<vault>/parked-bundle",
+      "owner": "personal",
+      "entry": "index.md",
+      "status": "dormant",
+      "repo_key": null
+    },
+    {
+      "id": "operational-notes",
+      "kind": "operational",
+      "path": "<vault>/ops-notes",
+      "owner": "personal",
+      "entry": "hot.md",
+      "status": "active",
+      "repo_key": null,
+      "exclude": ["_raw/**"]
+    },
+    {
+      "id": "proj-example",
+      "kind": "project",
+      "path": "<vault>/../projects/example-project",
+      "owner": "team",
+      "entry": "hot.md",
+      "status": "active",
+      "writable": true,
+      "repo_key": "example.com/org/example-project",
+      "exclude": ["node_modules/**", "dist/**", "_raw/**", ".obsidian/**"]
+    },
+    {
+      "id": "proj-upstream-readonly",
+      "kind": "project",
+      "path": "<vault>/../projects/third-party-clone",
+      "owner": "external",
+      "entry": "README.md",
+      "status": "active",
+      "writable": false,
+      "repo_key": "example.com/other-org/upstream-tool"
+    }
+  ]
+}
